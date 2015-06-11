@@ -1,0 +1,33 @@
+Sbopkg comes with two man pages that are the primary source of documentation: sbopkg(8) and sbopkg.conf(5). These man pages are kept up-to-date with functional changes in the script itself, so they are a good source of information on how to use sbopkg.
+
+Click here for the [sbopkg(8)](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg8.html) man page.
+
+Click here for the [sbopkg.conf(5)](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg-conf5.html) man page.
+
+Click here for the sbopkg command-line options (this is the same output as 'sbopkg -h').
+
+**Files**
+
+Some files that come with sbopkg are:
+
+Default [sbopkg.conf](https://github.com/sbopkg/sbopkg/blob/master/src/etc/sbopkg/sbopkg.conf) file.
+
+Default files in [renames.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/sbopkg/renames.d) directory.
+
+Default files in [repos.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/sbopkg/repos.d) directory.
+**Help**
+
+There are two places to go for help:
+
+    GitHub Issues
+    The official IRC channel, #sbopkg on irc.freenode.net.
+
+**Links**
+
+Here are some links to third-party resources, reviews, and information about sbopkg:
+
+* Review of sbopkg on [linux.com](http://www.linux.com/feature/148826)
+* Interview with sbopkg maintainer on [Season 2, Episode 19](http://www.thebadapples.info/ogg2.xml) of [the Bad Apples Podcast](http://www.thebadapples.info/) and again on [Season 5, Episode 10](http://www.thebadapples.info/index5.html).
+* Sbopkg [HOWTO](http://www.binrev.com/forums/index.php?automodule=blog&blogid=5&showentry=54) contributed by xKlaatux
+
+
