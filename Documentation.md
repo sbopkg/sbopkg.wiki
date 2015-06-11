@@ -1,10 +1,10 @@
 Sbopkg comes with two man pages that are the primary source of documentation: sbopkg(8) and sbopkg.conf(5). These man pages are kept up-to-date with functional changes in the script itself, so they are a good source of information on how to use sbopkg.
 
-Click here for the [sbopkg(8)](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg8.html) man page.
+Click [here](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg8.html) for the sbopkg(8) man page.
 
-Click here for the [sbopkg.conf(5)](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg-conf5.html) man page.
+Click [here](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg-conf5.html) for the sbopkg.conf(5) man page.
 
-Click here for the sbopkg command-line options (this is the same output as 'sbopkg -h').
+Click [here](https://github.com/sbopkg/sbopkg/blob/master/tools/sbopkg-help) for the sbopkg command-line options (this is the same output as 'sbopkg -h').
 
 **Files**
 
