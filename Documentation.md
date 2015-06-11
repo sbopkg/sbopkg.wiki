@@ -15,6 +15,7 @@ Default [sbopkg.conf](https://github.com/sbopkg/sbopkg/blob/master/src/etc/sbopk
 Default files in [renames.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/sbopkg/renames.d) directory.
 
 Default files in [repos.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/sbopkg/repos.d) directory.
+
 **Help**
 
 There are two places to go for help:
