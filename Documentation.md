@@ -20,8 +20,8 @@ Default files in [repos.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/
 
 There are two places to go for help:
 
-    GitHub Issues
-    The official IRC channel, #sbopkg on irc.freenode.net.
+[GitHub Issues](https://github.com/sbopkg/sbopkg/issues)
+The official IRC channel, **#sbopkg** on irc.freenode.net.
 
 **Links**
 
