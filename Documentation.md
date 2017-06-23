@@ -29,7 +29,6 @@ Here are some links to third-party resources, reviews, and information about sbo
 
 * Review of sbopkg on [linux.com](http://www.linux.com/feature/148826)
 * Interview with sbopkg maintainer on [Season 2, Episode 19](http://www.thebadapples.info/ogg2.xml) of [the Bad Apples Podcast](http://www.thebadapples.info/) and again on [Season 5, Episode 10](http://www.thebadapples.info/index5.html).
-* Sbopkg [HOWTO](http://www.binrev.com/forums/index.php?automodule=blog&blogid=5&showentry=54) contributed by xKlaatux
 * [Managing SBo Dependencies Easily](http://slackblogs.blogspot.com/2014/01/managing-sbo-dependencies-easily.html) by Willy Sudiarto Raharjo
 
 
