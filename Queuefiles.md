@@ -1,4 +1,4 @@
-The following document is included in the documentation directory included with the sbopkg package. Sample queuefiles are also included in that same documentation directory. Additionally, sbopkg co-developer Mauro Giachero has created a large repository of sbopkg queuefiles here: [http://gitorious.org/sbopkg-slackware-queues](http://gitorious.org/sbopkg-slackware-queues). 
+The following document is included in the documentation directory included with the sbopkg package. Sample queuefiles are also included in that same documentation directory.
 
 **README-queuefiles**
 
