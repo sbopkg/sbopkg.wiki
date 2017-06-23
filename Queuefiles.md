@@ -90,3 +90,16 @@ QUEUEDIR to where they are (see sbopkg.conf(5) for details).
     instance will apply. So if a user has "app" in one queuefile, and
     "-app" in a recursive queuefile that is loaded further down the
     list, the first instance, or "app" will prevail.
+
+**CUSTOM QUEUE**
+
+    Starting from 0.38.2, sqg is able to create custom queue. This will
+    enable users to create a custom queue generated for multiple scripts
+    available in the repository. For example:
+
+         sqg -p "qt5-webkit sshblock letsencrypt" -o myqueue
+
+    It will create a new queue file called myqueue.sqf and you can use it
+    with sbopkg to install from that queue:
+
+         sbopkg -i myqueue
