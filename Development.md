@@ -13,3 +13,6 @@ Bug reports, patches, diffs, or suggestions are welcomed and greatly appreciated
 * Chess Griffin (Original Author)
 * Willy Sudiarto Raharjo (Current Maintainer)
 
+**Contributors**
+
+There are a lot of people contributing to this project and we are excited to have more contributors in the future. All contributors are listed in the [THANKS](https://github.com/sbopkg/sbopkg/blob/master/src/usr/doc/THANKS) document. Let us know if your name is not yet listed.
