@@ -18,10 +18,11 @@ Default files in [repos.d](https://github.com/sbopkg/sbopkg/tree/master/src/etc/
 
 **Help**
 
-There are two places to go for help:
+There are three places to go for help:
 
 * [GitHub Issues](https://github.com/sbopkg/sbopkg/issues)
 * The official IRC channel, **#sbopkg** on irc.freenode.net.
+* [sbopkg-users](http://sbopkg.org/mailman/listinfo/sbopkg-users) mailing list
 
 **Links**
 
