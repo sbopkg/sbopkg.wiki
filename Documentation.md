@@ -27,8 +27,8 @@ There are two places to go for help:
 
 Here are some links to third-party resources, reviews, and information about sbopkg:
 
+* [Building and Installing Packages with sbopkg](https://docs.slackware.com/howtos:slackware_admin:building_packages_with_sbopkg)
 * Review of sbopkg on [linux.com](http://www.linux.com/feature/148826)
 * Interview with sbopkg maintainer on [Season 2, Episode 19](http://www.thebadapples.info/ogg2.xml) of [the Bad Apples Podcast](http://www.thebadapples.info/) and again on [Season 5, Episode 10](http://www.thebadapples.info/index5.html).
+* [Sbopkg on Slackware](https://blog.jeaye.com/2015/07/09/sbopkg/) by Jeaye
 * [Managing SBo Dependencies Easily](http://slackblogs.blogspot.com/2014/01/managing-sbo-dependencies-easily.html) by Willy Sudiarto Raharjo
-
-
